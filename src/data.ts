@@ -20,8 +20,8 @@ export const profile = {
   email: "mouhebabdelhafidh20@gmail.com",
   phone: "+49 155 10280220",
   phoneHref: "tel:015510280220",
-  location: "Waldems, Germany",
-  github: "https://github.com/MouhebAbdelhafidh",
+  location: "Frankfurt, Germany",
+  github: "https://github.com/MohebAbdelhafidh",
   linkedin: "https://www.linkedin.com/in/moheb-abdelhafidh-978282236/",
   cv: "DSCVMohebAbdelhafidh.pdf",
   photo: "picture.png",
@@ -67,6 +67,27 @@ export const cvHref = paperHref(
 )
 
 export const publications: Publication[] = [
+  {
+    title: "Memory in Action-Conditioned World Models: A Controlled Comparison of GRU, Transformer and xLSTM Cores on a Cue-Recall Task",
+    topic: "World models",
+    image: "blog2_gif.gif",
+    links: [
+      {
+        label: "Paper",
+        href: paperHref("GRUvsTransformervsxLSTM.pdf", "Memory in Action-Conditioned World Models: A Controlled Comparison of GRU, Transformer and xLSTM Cores on a Cue-Recall Task"),
+        title: "Memory in Action-Conditioned World Models: A Controlled Comparison of GRU, Transformer and xLSTM Cores on a Cue-Recall Task",
+        description:
+          "Benchmarking GRU, Transformer and xLSTM cores for memory in action-conditioned world models on a cue-recall task.",
+      },
+      {
+        label: "Code",
+        href: "https://github.com/mohebabdelhafidh/Memory-in-Action-Conditioned-World-Models-GRU-vs.-Transformer-vs.-xLSTM",
+        title: "Memory-in-Action-Conditioned-World-Models-GRU-vs.-Transformer-vs.-xLSTM",
+        description:
+          "Code for the benchmarking of GRU, Transformer and xLSTM cores system.",
+      }
+    ],
+  },
   {
     title: "GNN benchmarking for customs fraud link prediction",
     topic: "Graph neural networks · Link prediction",
